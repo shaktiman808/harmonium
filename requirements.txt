@@ -1,0 +1,7 @@
+# Harmonium Lid - Mac lid angle controlled harmonium
+numpy>=1.20.0
+sounddevice>=0.4.6
+
+# Mac lid angle sensor (2019+ MacBooks only)
+pybooklid>=1.0.0
+hidapi>=0.14.0
